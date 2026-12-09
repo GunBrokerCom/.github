@@ -4,10 +4,10 @@
   <br />
   <br />
 
-  <a href="https://www.gunbroker.com"><img alt="Since 1999" src="https://img.shields.io/badge/since-1999-FFBF00?style=for-the-badge&labelColor=073012"></a>
-  <a href="https://www.gunbroker.com"><img alt="9 million plus registered users" src="https://img.shields.io/badge/registered%20users-9M%2B-FFBF00?style=for-the-badge&labelColor=073012"></a>
-  <a href="https://www.gunbroker.com"><img alt="4.4 million plus daily listings" src="https://img.shields.io/badge/daily%20listings-4.4M%2B-FFBF00?style=for-the-badge&labelColor=073012"></a>
-  <a href="https://www.outdoorholding.com"><img alt="Nasdaq: POWW" src="https://img.shields.io/badge/nasdaq-POWW-FFBF00?style=for-the-badge&labelColor=073012"></a>
+  <a href="https://www.gunbroker.com"><img alt="Since 1999" src="https://img.shields.io/badge/since-1999-30363d?style=for-the-badge&labelColor=161b22"></a>
+  <a href="https://www.gunbroker.com"><img alt="9 million plus registered users" src="https://img.shields.io/badge/registered%20users-9M%2B-30363d?style=for-the-badge&labelColor=161b22"></a>
+  <a href="https://www.gunbroker.com"><img alt="4.4 million plus daily listings" src="https://img.shields.io/badge/daily%20listings-4.4M%2B-30363d?style=for-the-badge&labelColor=161b22"></a>
+  <a href="https://www.outdoorholding.com"><img alt="Nasdaq: POWW" src="https://img.shields.io/badge/nasdaq-POWW-30363d?style=for-the-badge&labelColor=161b22"></a>
 
   <h3>
     <a href="https://www.gunbroker.com">Shop GunBroker.com</a>
